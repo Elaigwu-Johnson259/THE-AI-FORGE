@@ -3,7 +3,7 @@
      Repo: https://github.com/rohitg00/ai-engineering-from-scratch -->
 
 ## Mission
-Change careers and build a RAG product.
+Become competent in AI engineering and build my personal model.
 
 ## Placement
 - Date: 2026-11-29
