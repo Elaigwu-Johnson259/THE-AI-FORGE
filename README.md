@@ -33,4 +33,4 @@ To continue in Codex, ask it to use the `learn` skill or say **“continue the c
 
 ## Progress
 
-My current plan and recorded progress are in [`LEARNING.md`](LEARNING.md). Phase 0 is included; it covers preparing and verifying the development environment before moving into the technical foundations.
+My current plan and detailed lesson history are in [`LEARNING.md`](LEARNING.md). I’ve completed the first five Phase 0 lessons, through **Jupyter Notebooks**. The next lesson is **Python Environments**. Three lessons are in the review queue: GPU setup, API key headers, and notebook cell order.
