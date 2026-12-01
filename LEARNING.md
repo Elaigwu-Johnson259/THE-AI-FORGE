@@ -38,6 +38,13 @@ Become competent in AI engineering and build my personal model.
 ## Progress log
 | Date | Lesson | Quiz | Note |
 |------|--------|------|------|
+| 2026-11-30 | 00-setup-and-tooling/01-dev-environment | 3/3 | Distinguished the Python runtime from package tools; reviewed the four-layer setup and route preflight. |
+| 2026-11-30 | 00-setup-and-tooling/02-git-and-collaboration | 3/3 | Explained stage, commit, and push; used branches for safe experiments and gitignore for large checkpoints. |
+| 2026-11-30 | 00-setup-and-tooling/03-gpu-setup-and-cloud | 1/3 | Review GPU detection commands and estimating parameter capacity from fp16 VRAM. |
+| 2026-11-30 | 00-setup-and-tooling/04-apis-and-keys | 2/3 | Explained requests, responses, SDKs, and secret storage; review Anthropic's x-api-key header. |
+| 2026-12-01 | 00-setup-and-tooling/05-jupyter-notebooks | 2/3 | Explained notebook cells, the kernel, and timing; review hidden dependencies from running cells out of order. |
 
 ## Review queue
-<empty for now; learn adds lessons the quizzes flag>
+- 00-setup-and-tooling/03-gpu-setup-and-cloud — GPU detection (`nvidia-smi` vs. PyTorch CUDA checks) and fp16 VRAM estimates.
+- 00-setup-and-tooling/04-apis-and-keys — Anthropic raw HTTP authentication uses the `x-api-key` header.
+- 00-setup-and-tooling/05-jupyter-notebooks — Out-of-order cell execution can create hidden dependencies; restart the kernel and run all cells to verify.
